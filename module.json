@@ -11,7 +11,7 @@
   "download": "https://github.com/FatherGoatly/Justgoofingtm/releases/latest/download/stat-block-importer.zip",
   "compatibility": {
     "minimum": "14.367",
-    "verified": "14.369",
+    "verified": "14.371",
     "maximum": "14"
   },
   "relationships": {
@@ -20,7 +20,7 @@
         "id": "dnd5e",
         "type": "system",
         "manifest": "https://raw.githubusercontent.com/foundryvtt/dnd5e/master/system.json",
-        "compatibility": { "minimum": "6.0.0", "verified": "6.0.6", "maximum": "6" }
+        "compatibility": { "minimum": "6.0.0", "verified": "6.1.2", "maximum": "6" }
       }
     ],
     "recommends": [
